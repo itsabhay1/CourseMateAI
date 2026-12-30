@@ -1,0 +1,24 @@
+.stApp { background: #F7F8FC; }
+[data-testid="stHeader"] { background: #F7F8FCdd; }
+[data-testid="stSidebar"] { background: #FFFFFF; border-right: 1px solid #e9e9f4; }
+[data-testid="stMainBlockContainer"] { max-width: 1000px; padding-top: 2rem; }
+h1,h2,h3 { letter-spacing: -.035em; color: #19213B; }
+.brand { display: flex; align-items: center; gap: 12px; margin: 8px 0 28px; }
+.brand-icon { width: 44px; height: 44px; display: grid; place-items: center; background: #6554DF; color: #fff; font-size: 26px; border-radius: 14px; box-shadow: 0 6px 18px #6554df30; }
+.brand b { display: block; font-size: 21px; letter-spacing: -.7px; }
+.brand small { display: block; color: #74798e; font-size: 12px; }
+.hero { position: relative; overflow: hidden; background: linear-gradient(116deg,#222046,#423489 65%,#7967eb); border-radius: 24px; padding: 38px; color: white; margin-bottom: 24px; box-shadow: 0 12px 30px #28215320; }
+.hero:after { content: ''; position: absolute; width: 250px; height: 250px; right: -45px; top: -80px; border: 1px solid #fff2; border-radius: 50%; box-shadow: 0 0 0 25px #ffffff08, 0 0 0 55px #ffffff08; pointer-events: none; }
+.hero-eyebrow { font-size: 11px; color: #ddd6ff; letter-spacing: .15em; font-weight: 700; }
+.hero h1 { margin: 12px 0; padding: 0; color: #fff; line-height: 1.1; font-size: clamp(30px,4vw,46px); letter-spacing: -1.6px; }
+.hero p { margin: 0; color: #eeeafa; max-width: 480px; font-size: 15px; line-height: 1.6; }
+.empty-state { text-align: center; padding: 40px 20px; background: white; border-radius: 20px; border: 1px dashed #dedbed; }
+.empty-icon { display: inline-grid; place-items: center; width: 68px; height: 68px; background: #eeeaff; border-radius: 20px; font-size: 32px; margin-bottom: 12px; }
+.empty-state h3 { margin: 0 0 8px; }
+.empty-state p { max-width: 360px; margin: auto; color: #697189; }
+.ready { display: inline-block; background: #edf8ef; color: #26774c; font-size: 13px; padding: 8px 13px; border-radius: 30px; margin-bottom: 15px; }
+[data-testid="stFileUploaderDropzone"] { background: #f8f6ff; border: 1px dashed #b6a8ef; border-radius: 13px; }
+[data-testid="stChatMessage"] { background: #fff; border: 1px solid #e8e8f1; padding: 14px; margin-bottom: 10px; border-radius: 16px; }
+[data-testid="stButton"] button { border-radius: 11px; font-weight: 600; }
+[data-testid="stChatInput"] { border-radius: 15px; }
+@media (max-width: 700px) { .hero { padding: 25px 21px; } }
